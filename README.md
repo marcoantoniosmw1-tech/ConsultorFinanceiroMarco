@@ -61,7 +61,7 @@ landing_page_project/
 ### Alterar Número do WhatsApp
 No arquivo `index.html`, linha 134, altere o número:
 ```html
-href="https://wa.me/5511999999999?text=Olá! Quero solicitar minha análise financeira gratuita."
+href="https://wa.me/5569999763318?text=Olá! Quero solicitar minha análise financeira gratuita."
 ```
 
 ### Alterar Cores
